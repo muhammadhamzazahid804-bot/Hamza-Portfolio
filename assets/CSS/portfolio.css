@@ -119,20 +119,17 @@ nav ul{
   margin-bottom: 18px;
 }
 .hero-section-content h1 strong {
-  background: linear-gradient(to right, #8b35f5, #06a6fa);
+  display: inline-block;
+  background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation:gradientMove 4s linear infinite;
 }
-h1 strong {
-  display: inline-block;
-  animation: spin 2s linear;
-}
-@keyframes spin {
-  from {
-    transform: perspective(400px) rotateY(0deg);
-  }
+@keyframes gradientMove {
   to {
-    transform: perspective(400px) rotateY(120deg);
+    background-position: 200% center;
   }
 }
 .hero-section-paragraph p{
@@ -223,10 +220,18 @@ i.code1 {
   margin-bottom: 18px;
 }
 .about-us-content h2 strong {
-  background: linear-gradient(to right, #8b35f5, #06a6fa);
+  display: inline-block;
+  background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  font-size: 90px;
+  animation:gradientMove 4s linear infinite;
+}
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
 }
 .about-us-content p {
   color: #9aa3c7;
@@ -327,10 +332,18 @@ i.code1 {
   margin-top: 20px;
 }
 .skills-content h2 strong {
-  background: linear-gradient(to right, #8b35f5, #06a6fa);
+   display: inline-block;
+  background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  font-size: 70px;
+  animation:gradientMove 4s linear infinite;
+}
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
 }
 .skills-contents {
   display: flex;
@@ -524,10 +537,18 @@ svg {
   margin-top: 20px;
 }
 .project-content h2 strong {
-  background: linear-gradient(to right, #8b35f5, #06a6fa);
+   display: inline-block;
+  background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  font-size: 70px;
+  animation:gradientMove 4s linear infinite;
+}
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
 }
 .project-contents {
   display: flex;
@@ -631,17 +652,25 @@ i.fa-solid.fa-paper-plane {
 .contact-content h2 {
   font-family: "poppins";
   color: #fff;
-  font-size: 52px;
+  font-size: 70px;
   letter-spacing: 6px;
   max-width: 100%;
   margin-bottom: 15px;
   margin-top: 18px;
 }
 .contact-content h2 strong {
-  background: linear-gradient(to right, #8b35f5, #06a6fa);
+   display: inline-block;
+  background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  font-size: 52px;
+  animation:gradientMove 4s linear infinite;
+}
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
 }
 .contact-grid {
   display: grid;
