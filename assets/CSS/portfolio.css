@@ -121,7 +121,6 @@ nav ul{
 .hero-section-content h1 strong {
   display: inline-block;
   background: linear-gradient(90deg, #8b35f5, #06a6fa);
-  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -575,6 +574,8 @@ svg {
   display: flex;
   flex-direction: column;
   height: 100%;
+  position: sticky;
+  top:0px;
 }
 .project-1-img img {
   width: 100%;
@@ -1130,6 +1131,7 @@ i.fa-solid.fa-paper-plane {
   .project-card-content h3 {
     font-size: 26px;
   }
+  
 }
 /* Tablet */
 @media (min-width: 768px) and (max-width: 1024px) {
@@ -1190,6 +1192,7 @@ i.fa-solid.fa-paper-plane {
   .project-card-content p {
     font-size: 13px;
   }
+  
 }
 
 /* =========================================================
