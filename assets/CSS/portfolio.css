@@ -606,8 +606,6 @@ svg {
   transition: all 0.6s ease;
   box-shadow: 0 0 20px rgba(139, 53, 245, 0.35);
 }
-
-
 .project-card-content h3 {
   color: #fff;
   font-size: 32px;
