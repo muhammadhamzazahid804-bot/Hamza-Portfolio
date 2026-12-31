@@ -598,6 +598,7 @@ svg {
 .project-1:hover {
   transform: translateY(-8px);
   transition: 0.4s ease all;
+  
 }
 .project-1:hover .hero-section-btn-1 a {
   color: #fff;
@@ -690,7 +691,16 @@ i.fa-solid.fa-paper-plane {
   align-items: end;
   gap: 25px;
   flex: wrap;
+   transition: box-shadow 0.4s ease;
 }
+.contact-grid-inner:hover{
+    box-shadow:
+    0 0 10px #8b35f5,
+    0 0 25px rgba(6, 166, 250, 0.6);
+    transform:translateY(-8px); 
+    transition:0.5s;    
+}
+
 .grid-content-icon i.fa-solid.fa-envelope {
   color: #fff;
   background: linear-gradient(135deg, #bd00ff, #7b00ff);
