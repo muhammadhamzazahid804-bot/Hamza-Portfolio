@@ -97,7 +97,7 @@ nav ul{
   background: #8b35f5;
   border-radius: 50%;
   display: inline-block;
-  animation: pulsedot infinite 2s;
+  animation: pulsedot linear infinite 2s;
 } 
 @keyframes pulsedot {
   0% {
