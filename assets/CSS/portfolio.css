@@ -4,16 +4,15 @@
   box-sizing: border-box;
 }
 .container {
-    max-width: 1260px;
-    margin: 0px auto;
-
+  max-width: 1260px;
+  margin: 0px auto;
 }
 body {
   padding: 0;
   margin: 0;
   background-color: #030510;
 }
-.sidebar{
+.sidebar {
   position: fixed;
   top: 0;
   right: 0;
@@ -21,16 +20,16 @@ body {
   width: 250px;
   z-index: 999;
   background-color: #030510;
-  display:none;
+  display: none;
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-start;
   gap: 20px;
 }
-.sidebar li{
+.sidebar li {
   width: 100%;
 }
-.sidebar a{
+.sidebar a {
   width: 100%;
 }
 
@@ -49,7 +48,7 @@ header {
   width: 200px;
   object-fit: cover;
 }
-.navbar nav ul{
+.navbar nav ul {
   display: flex;
 }
 .navbar nav ul li a {
@@ -62,7 +61,7 @@ header {
   background: transparent;
   line-height: 1.5;
 }
-nav ul{
+nav ul {
   list-style: none;
 }
 .navbar nav ul li a:hover {
@@ -98,17 +97,17 @@ nav ul{
   border-radius: 50%;
   display: inline-block;
   animation: pulsedot linear infinite 2s;
-} 
+}
 @keyframes pulsedot {
   0% {
     box-shadow: 0 0 0 0 #8b35f5;
-}
-70% {
+  }
+  70% {
     box-shadow: 0 0 0 6px rgba(17, 197, 217, 0);
-}
-100% {
+  }
+  100% {
     box-shadow: 0 0 0 0 rgba(17, 197, 217, 0);
-}
+  }
 }
 .hero-section-content h1 {
   margin-top: 30px;
@@ -119,19 +118,20 @@ nav ul{
   margin-bottom: 18px;
 }
 .hero-section-content h1 strong {
-  display: inline-block;
+   display: inline-block;
   background: linear-gradient(90deg, #8b35f5, #06a6fa);
+  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation:gradientMove 4s linear infinite;
+  animation: gradientMove 4s linear infinite;
 }
 @keyframes gradientMove {
   to {
     background-position: 200% center;
   }
 }
-.hero-section-paragraph p{
+.hero-section-paragraph p {
   max-width: 35%;
   color: #9aa3c7;
   font-family: "inter";
@@ -225,7 +225,7 @@ i.code1 {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation:gradientMove 4s linear infinite;
+  animation: gradientMove 4s linear infinite;
 }
 @keyframes gradientMove {
   to {
@@ -291,8 +291,8 @@ i.code1 {
 }
 .main-about-us {
   display: flex;
-  justify-content:space-between;
-  align-items:center;
+  justify-content: space-between;
+  align-items: center;
 }
 .about-us-img img {
   height: 480px;
@@ -331,13 +331,13 @@ i.code1 {
   margin-top: 20px;
 }
 .skills-content h2 strong {
-   display: inline-block;
+  display: inline-block;
   background: linear-gradient(90deg, #8b35f5, #06a6fa);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation:gradientMove 4s linear infinite;
+  animation: gradientMove 4s linear infinite;
 }
 @keyframes gradientMove {
   to {
@@ -380,16 +380,16 @@ i.code1 {
   flex: wrap;
 }
 .skills-card:hover {
-    transform: translateY(-10px) scale(1.02) !important;
-    transition: 0.7s;
+  transform: translateY(-10px) scale(1.02) !important;
+  transition: 0.7s;
 
-    border-color: #8B3DFF !important;
+  border-color: #8b3dff !important;
 
-    box-shadow:
-        0 0 5px #8B3DFF,
-        0 0 15px rgba(0, 153, 255, 0.5) !important;
+  box-shadow:
+    0 0 5px #8b3dff,
+    0 0 15px rgba(0, 153, 255, 0.5) !important;
 
-    background: #101632 !important;
+  background: #101632 !important;
 }
 .outer {
   width: 120px;
@@ -536,13 +536,13 @@ svg {
   margin-top: 20px;
 }
 .project-content h2 strong {
-   display: inline-block;
+  display: inline-block;
   background: linear-gradient(90deg, #8b35f5, #06a6fa);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation:gradientMove 4s linear infinite;
+  animation: gradientMove 4s linear infinite;
 }
 @keyframes gradientMove {
   to {
@@ -570,12 +570,12 @@ svg {
   gap: 25px;
   align-items: stretch;
 }
-.project-1{
+.project-1 {
   display: flex;
   flex-direction: column;
   height: 100%;
   position: sticky;
-  top:0px;
+  top: 0px;
 }
 .project-1-img img {
   width: 100%;
@@ -586,7 +586,7 @@ svg {
   border-top-right-radius: 20px;
 }
 .project-card-content {
-  background-color:#080B1C;
+  background-color: #080b1c;
   border-bottom-left-radius: 20px;
   border-bottom-right-radius: 20px;
   display: flex;
@@ -599,7 +599,6 @@ svg {
 .project-1:hover {
   transform: translateY(-8px);
   transition: 0.4s ease all;
-  
 }
 .project-1:hover .hero-section-btn-1 a {
   color: #fff;
@@ -660,13 +659,13 @@ i.fa-solid.fa-paper-plane {
   margin-top: 18px;
 }
 .contact-content h2 strong {
-   display: inline-block;
+  display: inline-block;
   background: linear-gradient(90deg, #8b35f5, #06a6fa);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation:gradientMove 4s linear infinite;
+  animation: gradientMove 4s linear infinite;
 }
 @keyframes gradientMove {
   to {
@@ -690,14 +689,14 @@ i.fa-solid.fa-paper-plane {
   align-items: end;
   gap: 25px;
   flex: wrap;
-   transition: box-shadow 0.4s ease;
+  transition: box-shadow 0.4s ease;
 }
-.contact-grid-inner:hover{
-    box-shadow:
+.contact-grid-inner:hover {
+  box-shadow:
     0 0 10px #8b35f5,
     0 0 25px rgba(6, 166, 250, 0.6);
-    transform:translateY(-8px); 
-    transition:0.5s;    
+  transform: translateY(-8px);
+  transition: 0.5s;
 }
 
 .grid-content-icon i.fa-solid.fa-envelope {
@@ -748,15 +747,13 @@ i.fa-solid.fa-paper-plane {
 .grid-content h4 {
   color: #fff;
   font-family: "poppins";
-  text-align:left;
+  text-align: left;
   font-size: 24px;
   font-weight: 600;
 }
 .grid-content {
-    text-align: left;
+  text-align: left;
 }
-
-
 
 /* =========================================================
    COMMON (sab screens)
@@ -1131,7 +1128,6 @@ i.fa-solid.fa-paper-plane {
   .project-card-content h3 {
     font-size: 26px;
   }
-  
 }
 /* Tablet */
 @media (min-width: 768px) and (max-width: 1024px) {
@@ -1192,7 +1188,6 @@ i.fa-solid.fa-paper-plane {
   .project-card-content p {
     font-size: 13px;
   }
-  
 }
 
 /* =========================================================
